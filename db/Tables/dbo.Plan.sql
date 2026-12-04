@@ -10,7 +10,9 @@ CREATE TABLE [dbo].[Plan]
 [ShapefileStatusID] [tinyint] NULL,
 [GMPBDate] [datetime2] NULL,
 [Name] [nvarchar] (50) COLLATE SQL_Latin1_General_CP1_CI_AS NULL,
-[isCompleted] [bit] NULL
+[isCompleted] [bit] NULL,
+[PlanReviewYear] [smallint] NULL,
+[CertificationDate] [datetime2] NULL
 ) ON [PRIMARY]
 GO
 ALTER TABLE [dbo].[Plan] ADD CONSTRAINT [PK_Plan_ID] PRIMARY KEY CLUSTERED ([ID]) ON [PRIMARY]
