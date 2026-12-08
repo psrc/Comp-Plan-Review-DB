@@ -17,6 +17,8 @@ CREATE TABLE [dbo].[Plan]
 GO
 ALTER TABLE [dbo].[Plan] ADD CONSTRAINT [PK_Plan_ID] PRIMARY KEY CLUSTERED ([ID]) ON [PRIMARY]
 GO
+ALTER TABLE [dbo].[Plan] ADD CONSTRAINT [UQ_Plan_JurisdictionID_Year] UNIQUE NONCLUSTERED ([JurisdictionID], [Year]) ON [PRIMARY]
+GO
 ALTER TABLE [dbo].[Plan] ADD CONSTRAINT [FK_Plan_Jurisdiction] FOREIGN KEY ([JurisdictionID]) REFERENCES [dbo].[Jurisdiction] ([ID])
 GO
 ALTER TABLE [dbo].[Plan] ADD CONSTRAINT [FK_Plan_ShapefileStatus] FOREIGN KEY ([ShapefileStatusID]) REFERENCES [dbo].[ShapefileStatus] ([ID])
